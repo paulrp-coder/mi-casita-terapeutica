@@ -1,7 +1,16 @@
 const CATALOG_PDF_URL =
-  'https://www.dropbox.com/scl/fi/vfv7psxozm5hjhi2e4ik2/Cat-logo-septiembre-2-MC.pdf?rlkey=jlysq7vrsffw5b9n9m5mkqpmr&st=9byj4cu5&dl=0'
+  'https://www.dropbox.com/scl/fi/vfv7psxozm5hjhi2e4ik2/Cat-logo-septiembre-2-MC.pdf?rlkey=jlysq7vrsffw5b9n9m5mkqpmr&st=9byj4cu5&dl=1'
 
 export default function ProductCatalog() {
+  const handleCatalogClick = () => {
+    if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+      window.gtag('event', 'catalog_download', {
+        event_category: 'engagement',
+        event_label: 'Catálogo de productos PDF',
+      });
+    }
+  };
+
   return (
     <section className="catalog-section" aria-labelledby="catalog-title">
       <div className="catalog-shell">
