@@ -1,4 +1,13 @@
 export default function WhatsAppButton() {
+const handleClick = () => {
+    if (typeof gtag === "function") {
+      gtag("event", "whatsapp_click", {
+        event_category: "contact",
+        event_label: "Floating WhatsApp Button",
+      });
+    }
+  };
+  
   return (
     <a
       href="https://wa.me/51985140104?text=Hola%2C%20me%20interesa%20saber%20m%C3%A1s%20sobre%20los%20servicios%20de%20Mi%20Casita%20Terap%C3%A9utica"
