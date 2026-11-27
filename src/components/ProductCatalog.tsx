@@ -1,5 +1,5 @@
 const CATALOG_PDF_URL =
-  'https://www.dropbox.com/scl/fi/vfv7psxozm5hjhi2e4ik2/Cat-logo-septiembre-2-MC.pdf?rlkey=jlysq7vrsffw5b9n9m5mkqpmr&st=9byj4cu5&dl=1'
+  'https://dropbox.com';
 
 export default function ProductCatalog() {
   const handleCatalogClick = () => {
@@ -47,8 +47,9 @@ export default function ProductCatalog() {
               href={CATALOG_PDF_URL}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={handleCatalogClick}
               className="catalog-download"
-              aria-label="Descargar catálogo de productos en PDF; se abre en una pestaña nueva"
+              aria-label="Descargar catálogo de productos en PDF"
             >
               <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none">
                 <path d="M12 4v10m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -57,7 +58,7 @@ export default function ProductCatalog() {
             </a>
           </div>
         </div>
-
+        
         <div className="catalog-preview" aria-label="Vista previa del catálogo de productos disponible en PDF">
           <div className="catalog-orbit catalog-orbit-one" />
           <div className="catalog-orbit catalog-orbit-two" />
